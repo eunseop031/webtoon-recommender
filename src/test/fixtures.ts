@@ -1,4 +1,5 @@
 import type { PublicWebtoon, Webtoon } from "@/lib/catalog/schema";
+import type { RecommendRequest } from "@/lib/taste/schema";
 
 export function makeWebtoon(over: Partial<Webtoon> = {}): Webtoon {
   return {
@@ -25,4 +26,17 @@ export function makeWebtoon(over: Partial<Webtoon> = {}): Webtoon {
 export function makePublic(over: Partial<PublicWebtoon> = {}): PublicWebtoon {
   const { verified: _v, popular: _p, licensedImage: _l, ...rest } = makeWebtoon();
   return { ...rest, ...over };
+}
+
+export function makeRequest(over: Partial<RecommendRequest> = {}): RecommendRequest {
+  return {
+    styles: ["thin-romance"],
+    genres: ["로맨스"],
+    liked: [],
+    unknownTitles: [],
+    seen: [],
+    feedback: [],
+    recommended: [],
+    ...over,
+  };
 }
