@@ -1,1 +1,1716 @@
-[]
+[
+  {
+    "id": "true-beauty",
+    "title": "여신강림",
+    "aliases": [],
+    "writers": [
+      "야옹이"
+    ],
+    "artists": [
+      "야옹이"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=703846&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "로맨스",
+      "학원"
+    ],
+    "styles": [],
+    "moods": [
+      "설레는",
+      "밝은"
+    ],
+    "pace": "보통",
+    "summary": "화장으로 전혀 다른 모습이 된 고등학생 주경이 맨얼굴을 숨긴 채 학교생활과 사랑을 겪는다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "lookism",
+    "title": "외모지상주의",
+    "aliases": [],
+    "writers": [
+      "박태준"
+    ],
+    "artists": [
+      "박태준"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=641253&no=1",
+    "status": "ongoing",
+    "ageRating": "15",
+    "genres": [
+      "학원",
+      "액션",
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "긴장감 있는",
+      "통쾌한"
+    ],
+    "pace": "빠름",
+    "summary": "괴롭힘을 당하던 박형석이 어느 날 전혀 다른 외모의 몸을 하나 더 얻으면서 두 개의 삶을 오간다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "tower-of-god",
+    "title": "신의 탑",
+    "aliases": [],
+    "writers": [
+      "SIU"
+    ],
+    "artists": [
+      "SIU"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=183559&no=1",
+    "status": "ongoing",
+    "ageRating": "12",
+    "genres": [
+      "판타지",
+      "액션"
+    ],
+    "styles": [],
+    "moods": [
+      "신비로운",
+      "긴장감 있는"
+    ],
+    "pace": "보통",
+    "summary": "자신의 전부였던 소녀를 쫓아 탑에 들어간 소년이 층마다 이어지는 시험을 치르며 올라간다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "love-revolution",
+    "title": "연애혁명",
+    "aliases": [],
+    "writers": [
+      "232"
+    ],
+    "artists": [
+      "232"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=570503&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "로맨스",
+      "개그",
+      "학원"
+    ],
+    "styles": [],
+    "moods": [
+      "웃긴",
+      "설레는"
+    ],
+    "pace": "보통",
+    "summary": "금세 사랑에 빠지는 공주영과 까칠한 여학생이 만나 벌이는 고등학생들의 연애 코미디.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "mount-hua",
+    "title": "화산귀환",
+    "aliases": [],
+    "writers": [
+      "비가"
+    ],
+    "artists": [
+      "LICO"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=769209&no=1",
+    "status": "ongoing",
+    "ageRating": "15",
+    "genres": [
+      "무협",
+      "액션"
+    ],
+    "styles": [],
+    "moods": [
+      "통쾌한",
+      "웃긴"
+    ],
+    "pace": "빠름",
+    "summary": "화산파의 옛 고수가 먼 훗날 어린아이로 되살아나, 몰락한 문파를 다시 일으키려 한다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "remarried-empress",
+    "title": "재혼 황후",
+    "aliases": [],
+    "writers": [
+      "알파타르트",
+      "히어리"
+    ],
+    "artists": [
+      "숨풀"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=735661&no=1",
+    "status": "ongoing",
+    "ageRating": "15",
+    "genres": [
+      "로맨스판타지",
+      "로맨스"
+    ],
+    "styles": [],
+    "moods": [
+      "긴장감 있는",
+      "통쾌한"
+    ],
+    "pace": "보통",
+    "summary": "황제가 데려온 여인 때문에 자리를 잃게 된 황후 나비에가 이혼을 받아들이고 이웃 나라에서 새 길을 찾는다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "dating-guide",
+    "title": "바른연애 길잡이",
+    "aliases": [],
+    "writers": [
+      "남수"
+    ],
+    "artists": [
+      "남수"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=703852&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "로맨스",
+      "개그"
+    ],
+    "styles": [],
+    "moods": [
+      "밝은",
+      "설레는"
+    ],
+    "pace": "보통",
+    "summary": "생활은 모범적이지만 연애만은 서툰 대학생 바름이 좋은 연애가 무엇인지 하나씩 배워 간다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "eleceed",
+    "title": "일렉시드",
+    "aliases": [],
+    "writers": [
+      "손제호"
+    ],
+    "artists": [
+      "제나"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=717481&no=1",
+    "status": "ongoing",
+    "ageRating": "12",
+    "genres": [
+      "액션",
+      "판타지"
+    ],
+    "styles": [],
+    "moods": [
+      "밝은",
+      "통쾌한"
+    ],
+    "pace": "빠름",
+    "summary": "능력을 숨기고 살던 착한 고등학생 지우가 고양이 모습이 된 최강 각성자 카이든을 만나 성장한다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "freedraw",
+    "title": "프리드로우",
+    "aliases": [],
+    "writers": [
+      "전선욱"
+    ],
+    "artists": [
+      "전선욱"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=597447&no=1",
+    "status": "completed",
+    "ageRating": "15",
+    "genres": [
+      "학원",
+      "액션",
+      "개그"
+    ],
+    "styles": [],
+    "moods": [
+      "통쾌한",
+      "웃긴"
+    ],
+    "pace": "빠름",
+    "summary": "싸움을 잘하던 학생이 만화부에서 그림이라는 꿈을 만나며 벌어지는 학교 이야기.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "sound-of-heart",
+    "title": "마음의소리",
+    "aliases": [],
+    "writers": [
+      "조석"
+    ],
+    "artists": [
+      "조석"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=20853&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "개그",
+      "일상"
+    ],
+    "styles": [],
+    "moods": [
+      "웃긴",
+      "밝은"
+    ],
+    "pace": "빠름",
+    "summary": "작가 자신과 가족을 주인공으로 엉뚱한 일상을 과장해 그린 짧은 개그 만화.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "with-gods",
+    "title": "신과함께",
+    "aliases": [],
+    "writers": [
+      "주호민"
+    ],
+    "artists": [
+      "주호민"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=697685&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "판타지",
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "감동적인",
+      "신비로운"
+    ],
+    "pace": "보통",
+    "summary": "한국의 민속 신앙을 바탕으로 저승, 이승, 신화의 세 이야기를 오늘날의 감각으로 풀어낸다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "god-of-highschool",
+    "title": "갓 오브 하이스쿨",
+    "aliases": [],
+    "writers": [
+      "박용제"
+    ],
+    "artists": [
+      "박용제"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=318995&no=1",
+    "status": "completed",
+    "ageRating": "15",
+    "genres": [
+      "액션",
+      "판타지"
+    ],
+    "styles": [],
+    "moods": [
+      "통쾌한",
+      "긴장감 있는"
+    ],
+    "pace": "빠름",
+    "summary": "고등학생 최강자를 가리는 격투 대회에 나선 이들이 점점 더 큰 힘의 싸움에 휘말린다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "world-of-girls",
+    "title": "소녀의 세계",
+    "aliases": [],
+    "writers": [
+      "모랑지"
+    ],
+    "artists": [
+      "모랑지"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=654774&no=1",
+    "status": "completed",
+    "ageRating": "all",
+    "genres": [
+      "학원",
+      "드라마",
+      "일상"
+    ],
+    "styles": [],
+    "moods": [
+      "따뜻한",
+      "밝은"
+    ],
+    "pace": "느림",
+    "summary": "평범한 학교생활을 꿈꾸던 나리가 눈에 띄는 세 친구와 어울리며 진짜 친구가 되어 간다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "spirit-fingers",
+    "title": "스피릿 핑거스",
+    "aliases": [],
+    "writers": [
+      "한경찰"
+    ],
+    "artists": [
+      "한경찰"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=654809&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "로맨스",
+      "학원"
+    ],
+    "styles": [],
+    "moods": [
+      "밝은",
+      "따뜻한",
+      "설레는"
+    ],
+    "pace": "보통",
+    "summary": "자신감 없던 여고생이 그림 모임에 들어가 사람들을 만나며 자기만의 색을 찾아 간다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "solo-leveling",
+    "title": "나 혼자만 레벨업",
+    "aliases": [],
+    "writers": [
+      "추공",
+      "현군"
+    ],
+    "artists": [
+      "장성락"
+    ],
+    "platform": "kakao-page",
+    "episode1Url": "https://page.kakao.com/content/50866481/viewer/50896826",
+    "status": "completed",
+    "ageRating": "15",
+    "genres": [
+      "액션",
+      "판타지"
+    ],
+    "styles": [],
+    "moods": [
+      "통쾌한",
+      "긴장감 있는"
+    ],
+    "pace": "빠름",
+    "summary": "가장 약한 헌터 성진우가 이중 던전에서 죽을 고비를 넘긴 뒤, 혼자만 성장하는 능력을 얻는다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "itaewon-class",
+    "title": "이태원 클라쓰",
+    "aliases": [],
+    "writers": [
+      "광진"
+    ],
+    "artists": [
+      "광진"
+    ],
+    "platform": "kakao-webtoon",
+    "episode1Url": "https://webtoon.kakao.com/viewer/%EC%9D%B4%ED%83%9C%EC%9B%90-%ED%81%B4%EB%9D%BC%EC%93%B0-002/40405",
+    "status": "completed",
+    "ageRating": "15",
+    "genres": [
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "통쾌한",
+      "긴장감 있는"
+    ],
+    "pace": "빠름",
+    "summary": "박새로이가 이태원에 작은 술집을 열고 거대 외식 기업에 맞서 자기 방식으로 성공하려 한다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "love-alarm",
+    "title": "좋아하면 울리는",
+    "aliases": [],
+    "writers": [
+      "천계영"
+    ],
+    "artists": [
+      "천계영"
+    ],
+    "platform": "kakao-webtoon",
+    "episode1Url": "https://webtoon.kakao.com/viewer/%EC%A2%8B%EC%95%84%ED%95%98%EB%A9%B4-%EC%9A%B8%EB%A6%AC%EB%8A%94-002/27025",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "로맨스",
+      "학원"
+    ],
+    "styles": [],
+    "moods": [
+      "설레는",
+      "슬픈"
+    ],
+    "pace": "보통",
+    "summary": "좋아하는 사람이 가까이 오면 울리는 앱이 퍼진 세상에서 조조가 자신의 진짜 마음을 찾아간다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "tales-unusual",
+    "title": "기기괴괴",
+    "aliases": [],
+    "writers": [
+      "오성대"
+    ],
+    "artists": [
+      "오성대"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=557672&no=1",
+    "status": "ongoing",
+    "ageRating": "15",
+    "genres": [
+      "공포",
+      "스릴러"
+    ],
+    "styles": [],
+    "moods": [
+      "어두운",
+      "긴장감 있는",
+      "잔혹한"
+    ],
+    "pace": "빠름",
+    "summary": "기묘한 물건과 사람들의 욕심이 불러온 섬뜩한 일을 짧은 이야기로 묶었다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "cheese-trap",
+    "title": "치즈인더트랩",
+    "aliases": [
+      "치인트"
+    ],
+    "writers": [
+      "순끼"
+    ],
+    "artists": [
+      "순끼"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=186811&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "로맨스",
+      "스릴러",
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "긴장감 있는",
+      "설레는"
+    ],
+    "pace": "느림",
+    "summary": "대학생 홍설이 완벽해 보이지만 어딘가 서늘한 선배 유정과 가까워지며 그의 속을 의심한다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "mart-1000",
+    "title": "쌉니다 천리마마트",
+    "aliases": [],
+    "writers": [
+      "김규삼"
+    ],
+    "artists": [
+      "김규삼"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=697679&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "개그",
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "웃긴",
+      "통쾌한"
+    ],
+    "pace": "빠름",
+    "summary": "대기업의 골칫거리 마트에 좌천된 임원이 망하게 하려고 벌인 일마다 이상하게 잘 풀린다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "middle-school-a",
+    "title": "여중생A",
+    "aliases": [],
+    "writers": [
+      "허5파6"
+    ],
+    "artists": [
+      "허5파6"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=647946&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "드라마",
+      "학원"
+    ],
+    "styles": [],
+    "moods": [
+      "잔잔한",
+      "슬픈",
+      "감동적인"
+    ],
+    "pace": "느림",
+    "summary": "집과 학교 어디에도 마음 둘 곳이 없는 중학생이 게임과 글쓰기에 기대며 사람들에게 다가간다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "revival-man",
+    "title": "부활남",
+    "aliases": [],
+    "writers": [
+      "채용택"
+    ],
+    "artists": [
+      "김재한"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=670139&no=1",
+    "status": "ongoing",
+    "ageRating": "15",
+    "genres": [
+      "액션",
+      "스릴러"
+    ],
+    "styles": [],
+    "moods": [
+      "통쾌한",
+      "긴장감 있는"
+    ],
+    "pace": "빠름",
+    "summary": "죽어도 사흘 만에 되살아나는 백수 석환이 거대 폭력 조직과 맞붙는다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "money-game",
+    "title": "머니게임",
+    "aliases": [],
+    "writers": [
+      "배진수"
+    ],
+    "artists": [
+      "배진수"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=720190&no=1",
+    "status": "completed",
+    "ageRating": "15",
+    "genres": [
+      "스릴러",
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "긴장감 있는",
+      "어두운"
+    ],
+    "pace": "빠름",
+    "summary": "큰 빚을 진 사람들이 거액의 상금을 나눠 갖는 폐쇄 공간 게임에 참가해 서로를 의심한다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "youth-blossom",
+    "title": "청춘 블라썸",
+    "aliases": [],
+    "writers": [
+      "홍덕"
+    ],
+    "artists": [
+      "NEMONE"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=746834&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "로맨스",
+      "학원",
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "설레는",
+      "슬픈"
+    ],
+    "pace": "보통",
+    "summary": "같은 학교를 거쳐 간 학생들의 풋풋한 사랑과 남은 상처를 여러 시점으로 엮는다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "trauma-center",
+    "title": "중증외상센터 : 골든 아워",
+    "aliases": [
+      "중증외상센터"
+    ],
+    "writers": [
+      "한산이가"
+    ],
+    "artists": [
+      "홍비치라"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=738174&no=1",
+    "status": "completed",
+    "ageRating": "15",
+    "genres": [
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "긴장감 있는",
+      "통쾌한"
+    ],
+    "pace": "빠름",
+    "summary": "뛰어난 외과의가 이름뿐이던 중증외상팀을 맡아 위급한 환자를 살리며 병원의 벽과 부딪힌다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "joseon-talk",
+    "title": "조선왕조실톡",
+    "aliases": [],
+    "writers": [
+      "무적핑크"
+    ],
+    "artists": [
+      "무적핑크"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=642598&no=1",
+    "status": "completed",
+    "ageRating": "all",
+    "genres": [
+      "역사",
+      "개그"
+    ],
+    "styles": [],
+    "moods": [
+      "웃긴",
+      "밝은"
+    ],
+    "pace": "빠름",
+    "summary": "조선왕조실록에 적힌 사건을 왕과 신하들의 메신저 대화로 바꿔 들려준다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "navillera",
+    "title": "나빌레라",
+    "aliases": [],
+    "writers": [
+      "HUN"
+    ],
+    "artists": [
+      "지민"
+    ],
+    "platform": "kakao-webtoon",
+    "episode1Url": "https://webtoon.kakao.com/viewer/%EB%82%98%EB%B9%8C%EB%A0%88%EB%9D%BC-001/38017",
+    "status": "completed",
+    "ageRating": "all",
+    "genres": [
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "감동적인",
+      "따뜻한"
+    ],
+    "pace": "보통",
+    "summary": "평생 발레를 꿈꿔 온 일흔 살 덕출이 발레단을 찾아가 방황하는 스물넷 채록과 함께 도전한다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "mental-string",
+    "title": "놓지마 정신줄",
+    "aliases": [],
+    "writers": [
+      "신태훈"
+    ],
+    "artists": [
+      "나승훈"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=81482&no=1",
+    "status": "completed",
+    "ageRating": "all",
+    "genres": [
+      "개그",
+      "일상"
+    ],
+    "styles": [],
+    "moods": [
+      "웃긴",
+      "밝은"
+    ],
+    "pace": "빠름",
+    "summary": "정신줄을 쉽게 놓아 버리는 가족이 사소한 일을 걷잡을 수 없는 소동으로 키운다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "all-of-us-dead",
+    "title": "지금 우리 학교는",
+    "aliases": [],
+    "writers": [
+      "주동근"
+    ],
+    "artists": [
+      "주동근"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=67235&no=1",
+    "status": "completed",
+    "ageRating": "15",
+    "genres": [
+      "공포",
+      "스릴러",
+      "학원"
+    ],
+    "styles": [],
+    "moods": [
+      "긴장감 있는",
+      "잔혹한",
+      "어두운"
+    ],
+    "pace": "빠름",
+    "summary": "좀비가 퍼진 고등학교에 갇힌 학생들이 구조를 기다리며 살아남으려 애쓴다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "estate-developer",
+    "title": "역대급 영지 설계사",
+    "aliases": [],
+    "writers": [
+      "문백경",
+      "이현민"
+    ],
+    "artists": [
+      "김현수"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=777767&no=1",
+    "status": "ongoing",
+    "ageRating": "12",
+    "genres": [
+      "판타지",
+      "개그"
+    ],
+    "styles": [],
+    "moods": [
+      "웃긴",
+      "통쾌한"
+    ],
+    "pace": "빠름",
+    "summary": "소설 속 귀족이 된 토목공학도가 망해 가는 영지를 설계하고 건설하고 분양해서 살려 낸다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "makeup-man",
+    "title": "화장 지워주는 남자",
+    "aliases": [],
+    "writers": [
+      "이연"
+    ],
+    "artists": [
+      "이연"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=710754&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "감동적인",
+      "긴장감 있는"
+    ],
+    "pace": "보통",
+    "summary": "화장에 관심 없던 대학생 예슬이 메이크업 대회에서 천재 아티스트 유성의 모델이 된다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "monster-bride",
+    "title": "괴물신부",
+    "aliases": [],
+    "writers": [
+      "상범",
+      "스테익"
+    ],
+    "artists": [
+      "상범",
+      "스테익"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=728751&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "판타지",
+      "로맨스",
+      "개그"
+    ],
+    "styles": [],
+    "moods": [
+      "웃긴",
+      "신비로운"
+    ],
+    "pace": "보통",
+    "summary": "괴물도 이길 만큼 힘이 센 여고생 해나 앞에 괴물 신랑 후보들이 나타난다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "had-a-dog",
+    "title": "개를 낳았다",
+    "aliases": [],
+    "writers": [
+      "이선"
+    ],
+    "artists": [
+      "이선"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=712362&no=1",
+    "status": "completed",
+    "ageRating": "all",
+    "genres": [
+      "일상",
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "따뜻한",
+      "감동적인"
+    ],
+    "pace": "느림",
+    "summary": "강아지 명동이를 가족으로 맞은 자매가 반려견과 산다는 일의 기쁨과 책임을 배워 간다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "looking-down",
+    "title": "땅 보고 걷는 아이",
+    "aliases": [],
+    "writers": [
+      "다온"
+    ],
+    "artists": [
+      "다온"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=725831&no=1",
+    "status": "completed",
+    "ageRating": "15",
+    "genres": [
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "어두운",
+      "슬픈"
+    ],
+    "pace": "느림",
+    "summary": "가정 폭력 속에서 늘 주눅 들어 자란 겨울이 폭력이 남긴 흔적을 담담히 돌아본다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "gwigok-door",
+    "title": "귀곡의 문",
+    "aliases": [],
+    "writers": [
+      "삼촌"
+    ],
+    "artists": [
+      "삼촌"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=718020&no=1",
+    "status": "completed",
+    "ageRating": "15",
+    "genres": [
+      "공포",
+      "개그",
+      "일상"
+    ],
+    "styles": [],
+    "moods": [
+      "웃긴",
+      "어두운"
+    ],
+    "pace": "보통",
+    "summary": "월세가 싸다는 이유로 귀신 소굴로 이름난 빌라에 들어온 나랑과 이웃들의 으스스한 일상.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "peaceful-brothers",
+    "title": "오늘도 형제는 평화롭다",
+    "aliases": [],
+    "writers": [
+      "GIMS"
+    ],
+    "artists": [
+      "GIMS"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=692510&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "개그",
+      "일상"
+    ],
+    "styles": [],
+    "moods": [
+      "웃긴",
+      "밝은"
+    ],
+    "pace": "빠름",
+    "summary": "사이가 좋은 듯 아닌 듯한 형제가 날마다 벌이는 유치하고 엉뚱한 사건들.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "mermaid-swim",
+    "title": "인어를 위한 수영교실",
+    "aliases": [],
+    "writers": [
+      "용찬"
+    ],
+    "artists": [
+      "용찬"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=728900&no=1",
+    "status": "completed",
+    "ageRating": "all",
+    "genres": [
+      "로맨스",
+      "학원",
+      "판타지"
+    ],
+    "styles": [],
+    "moods": [
+      "설레는",
+      "따뜻한"
+    ],
+    "pace": "보통",
+    "summary": "헤엄치지 못하는 인어 초아와 자신감 없는 수영 선수 수영이 서로를 도우며 자란다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "pull-hair",
+    "title": "머리카락을 뽑으면",
+    "aliases": [],
+    "writers": [
+      "이다몽"
+    ],
+    "artists": [
+      "이다몽"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=729038&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "드라마",
+      "학원",
+      "로맨스"
+    ],
+    "styles": [],
+    "moods": [
+      "신비로운",
+      "긴장감 있는"
+    ],
+    "pace": "보통",
+    "summary": "머리카락이 뽑히면 기억을 잃는 중학생 지은이 사라진 방학의 기억을 되찾으려 한다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "garden-club",
+    "title": "텃밭부 사건일지",
+    "aliases": [],
+    "writers": [
+      "오이츄"
+    ],
+    "artists": [
+      "오이츄"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=732259&no=1",
+    "status": "completed",
+    "ageRating": "15",
+    "genres": [
+      "스릴러",
+      "학원",
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "긴장감 있는",
+      "어두운"
+    ],
+    "pace": "보통",
+    "summary": "여자중학교로 전학 온 예온이 텃밭부 친구들과 함께 학교에서 일어난 사건의 진실을 쫓는다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "blooming-day",
+    "title": "꽃 피는 날",
+    "aliases": [],
+    "writers": [
+      "두루"
+    ],
+    "artists": [
+      "두루"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=703841&no=1",
+    "status": "completed",
+    "ageRating": "all",
+    "genres": [
+      "로맨스",
+      "학원"
+    ],
+    "styles": [],
+    "moods": [
+      "설레는",
+      "잔잔한"
+    ],
+    "pace": "느림",
+    "summary": "버스에서 우연히 만난 다른 학교 두 학생이 천천히 서로의 마음을 알아 간다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "housekeeper",
+    "title": "하우스키퍼",
+    "aliases": [],
+    "writers": [
+      "채용택"
+    ],
+    "artists": [
+      "유현"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=723046&no=1",
+    "status": "completed",
+    "ageRating": "15",
+    "genres": [
+      "SF",
+      "액션",
+      "스릴러"
+    ],
+    "styles": [],
+    "moods": [
+      "어두운",
+      "긴장감 있는"
+    ],
+    "pace": "빠름",
+    "summary": "바이러스로 무너진 다른 차원의 세계에서 살아남은 인간과 그들을 지키는 존재가 싸움을 이어 간다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "girl-i-know",
+    "title": "아는 여자애",
+    "aliases": [],
+    "writers": [
+      "허니비"
+    ],
+    "artists": [
+      "허니비"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=738809&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "로맨스",
+      "학원",
+      "판타지"
+    ],
+    "styles": [],
+    "moods": [
+      "설레는",
+      "슬픈"
+    ],
+    "pace": "보통",
+    "summary": "2009년으로 돌아간 하영이 죽은 첫사랑의 운명과 자신의 과거를 바꾸려 한다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "animal-school",
+    "title": "환생동물학교",
+    "aliases": [],
+    "writers": [
+      "엘렌 심"
+    ],
+    "artists": [
+      "엘렌 심"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=700139&no=1",
+    "status": "completed",
+    "ageRating": "all",
+    "genres": [
+      "일상",
+      "판타지",
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "따뜻한",
+      "감동적인",
+      "슬픈"
+    ],
+    "pace": "느림",
+    "summary": "사람으로 환생할 동물들이 다니는 학교에서 초보 선생님이 주인을 그리워하는 학생들을 맡는다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "predator",
+    "title": "포식동물",
+    "aliases": [],
+    "writers": [
+      "신희빈"
+    ],
+    "artists": [
+      "치훈"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=773417&no=1",
+    "status": "completed",
+    "ageRating": "15",
+    "genres": [
+      "공포",
+      "스릴러",
+      "판타지"
+    ],
+    "styles": [],
+    "moods": [
+      "어두운",
+      "잔혹한"
+    ],
+    "pace": "보통",
+    "summary": "괴물로 변한 친구를 살리려고 상진은 탐욕스러운 사람들을 먹이로 데려온다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "one-second",
+    "title": "1초",
+    "aliases": [],
+    "writers": [
+      "시니"
+    ],
+    "artists": [
+      "광운"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=725586&no=1",
+    "status": "ongoing",
+    "ageRating": "12",
+    "genres": [
+      "드라마",
+      "액션"
+    ],
+    "styles": [],
+    "moods": [
+      "긴장감 있는",
+      "감동적인"
+    ],
+    "pace": "빠름",
+    "summary": "긴장하면 앞일이 보이는 호수가 소방관이 되어 동료들과 위급한 현장에 뛰어든다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "last-golden-child",
+    "title": "최후의 금빛아이",
+    "aliases": [],
+    "writers": [
+      "알깨"
+    ],
+    "artists": [
+      "새몽"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=772734&no=1",
+    "status": "completed",
+    "ageRating": "15",
+    "genres": [
+      "판타지",
+      "액션"
+    ],
+    "styles": [],
+    "moods": [
+      "어두운",
+      "신비로운",
+      "슬픈"
+    ],
+    "pace": "보통",
+    "summary": "신에게 모든 것을 빼앗긴 소녀 록시가 언니를 되살릴 심장을 찾아 험한 여행을 떠난다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "may-i-bite",
+    "title": "물어보는 사이",
+    "aliases": [],
+    "writers": [
+      "성은"
+    ],
+    "artists": [
+      "성은"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=772725&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "로맨스",
+      "판타지"
+    ],
+    "styles": [],
+    "moods": [
+      "설레는",
+      "웃긴"
+    ],
+    "pace": "보통",
+    "summary": "두통에 시달리는 연예인 채이가 자신을 물면 낫게 해 주는 뱀파이어 톱스타와 계약 연애를 한다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "blade-dance",
+    "title": "칼부림",
+    "aliases": [],
+    "writers": [
+      "고일권"
+    ],
+    "artists": [
+      "고일권"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=602916&no=1",
+    "status": "ongoing",
+    "ageRating": "15",
+    "genres": [
+      "역사",
+      "액션",
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "어두운",
+      "긴장감 있는",
+      "잔혹한"
+    ],
+    "pace": "느림",
+    "summary": "인조반정과 이괄의 난으로 흔들리는 17세기 조선에서 함이가 전쟁과 정치의 한가운데에 선다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "greatest-magician",
+    "title": "가장 위대한 마술사",
+    "aliases": [],
+    "writers": [
+      "김윤찬"
+    ],
+    "artists": [
+      "김윤찬"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=848576&no=1",
+    "status": "ongoing",
+    "ageRating": "12",
+    "genres": [
+      "판타지",
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "신비로운",
+      "어두운"
+    ],
+    "pace": "보통",
+    "summary": "세상을 구하고 사라진 마술사 원효를 동경하던 아라가 10년 뒤 무너진 모습의 그를 만난다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "reaper-203",
+    "title": "203호 저승사자",
+    "aliases": [],
+    "writers": [
+      "샤니"
+    ],
+    "artists": [
+      "샤니"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=670140&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "개그",
+      "일상",
+      "판타지"
+    ],
+    "styles": [],
+    "moods": [
+      "웃긴",
+      "밝은"
+    ],
+    "pace": "빠름",
+    "summary": "자취생 현제의 집 203호에 커피를 좋아하는 저승사자가 찾아오며 시작되는 소동.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "sleet-boy",
+    "title": "진눈깨비 소년",
+    "aliases": [],
+    "writers": [
+      "쥬드 프라이데이"
+    ],
+    "artists": [
+      "쥬드 프라이데이"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=622643&no=1",
+    "status": "completed",
+    "ageRating": "all",
+    "genres": [
+      "로맨스",
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "잔잔한",
+      "따뜻한"
+    ],
+    "pace": "느림",
+    "summary": "이사 온 집에서 그림 한 점을 발견한 해나가 고등학교 미술부 후배 우진과의 시간을 떠올린다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "americano-exodus",
+    "title": "아메리카노 엑소더스",
+    "aliases": [],
+    "writers": [
+      "박지은"
+    ],
+    "artists": [
+      "박지은"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=622644&no=1",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "판타지",
+      "액션"
+    ],
+    "styles": [],
+    "moods": [
+      "신비로운",
+      "밝은"
+    ],
+    "pace": "보통",
+    "summary": "여자만 마법을 쓰는 세계에서 온 남자 마법사 아멜이 정체를 숨기고 서울에서 도망자들을 쫓는다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "joe-area",
+    "title": "조의 영역",
+    "aliases": [],
+    "writers": [
+      "조석"
+    ],
+    "artists": [
+      "조석"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=511445&no=1",
+    "status": "completed",
+    "ageRating": "15",
+    "genres": [
+      "공포",
+      "스릴러",
+      "SF"
+    ],
+    "styles": [],
+    "moods": [
+      "긴장감 있는",
+      "어두운"
+    ],
+    "pace": "빠름",
+    "summary": "물고기들에게 강과 바다를 빼앗긴 세상에서 물가로 내몰린 사람들이 살아남으려 한다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "gyeryong-fairy",
+    "title": "계룡선녀전",
+    "aliases": [],
+    "writers": [
+      "돌배"
+    ],
+    "artists": [
+      "돌배"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=693431&no=1",
+    "status": "completed",
+    "ageRating": "all",
+    "genres": [
+      "판타지",
+      "로맨스",
+      "일상"
+    ],
+    "styles": [],
+    "moods": [
+      "따뜻한",
+      "신비로운",
+      "잔잔한"
+    ],
+    "pace": "느림",
+    "summary": "699살 바리스타 선녀가 환생한 남편과 잃어버린 날개옷을 찾아 서울로 간다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "dunggulle",
+    "title": "둥굴레차!",
+    "aliases": [],
+    "writers": [
+      "기라"
+    ],
+    "artists": [
+      "기라"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=626939&no=1",
+    "status": "ongoing",
+    "ageRating": "12",
+    "genres": [
+      "판타지",
+      "액션",
+      "학원"
+    ],
+    "styles": [],
+    "moods": [
+      "밝은",
+      "신비로운"
+    ],
+    "pace": "보통",
+    "summary": "사신의 증표를 지니고 태어난 네 소년이 함께 무술을 익히며 자란다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "killer-wife",
+    "title": "유부녀 킬러",
+    "aliases": [],
+    "writers": [
+      "YOON"
+    ],
+    "artists": [
+      "검둥"
+    ],
+    "platform": "kakao-webtoon",
+    "episode1Url": "https://webtoon.kakao.com/viewer/%EC%9C%A0%EB%B6%80%EB%85%80-%ED%82%AC%EB%9F%AC-001/88700",
+    "status": "ongoing",
+    "ageRating": "15",
+    "genres": [
+      "액션",
+      "드라마",
+      "개그"
+    ],
+    "styles": [],
+    "moods": [
+      "긴장감 있는",
+      "통쾌한"
+    ],
+    "pace": "보통",
+    "summary": "육아휴직을 마치고 돌아온 5년 차 직장인 보나의 진짜 일은 암살이다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "holy-divorce",
+    "title": "신성한, 이혼",
+    "aliases": [],
+    "writers": [
+      "강태경"
+    ],
+    "artists": [
+      "강태경"
+    ],
+    "platform": "kakao-webtoon",
+    "episode1Url": "https://webtoon.kakao.com/viewer/%EC%8B%A0%EC%84%B1%ED%95%9C-%EC%9D%B4%ED%98%BC-002/73595",
+    "status": "completed",
+    "ageRating": "15",
+    "genres": [
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "잔잔한",
+      "감동적인"
+    ],
+    "pace": "보통",
+    "summary": "이혼 전문 변호사 신성한이 저마다의 사정을 안고 찾아온 의뢰인들의 싸움을 돕는다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "tiger-comes",
+    "title": "호랑이 들어와요",
+    "aliases": [],
+    "writers": [
+      "배세혁"
+    ],
+    "artists": [
+      "유은"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=757904&no=1",
+    "status": "completed",
+    "ageRating": "all",
+    "genres": [
+      "일상",
+      "판타지",
+      "개그"
+    ],
+    "styles": [],
+    "moods": [
+      "따뜻한",
+      "밝은"
+    ],
+    "pace": "느림",
+    "summary": "아이가 없던 부부의 집에 어린 호랑이 신령 랑아와 호야가 찾아와 함께 살게 된다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "awl",
+    "title": "송곳",
+    "aliases": [],
+    "writers": [
+      "최규석"
+    ],
+    "artists": [
+      "최규석"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=602922&no=1",
+    "status": "completed",
+    "ageRating": "15",
+    "genres": [
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "긴장감 있는",
+      "어두운"
+    ],
+    "pace": "보통",
+    "summary": "대형 마트 관리자 이수인이 직원들을 내보내라는 부당한 지시를 거부하고 노동조합에 뛰어든다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "super-secret",
+    "title": "슈퍼 시크릿",
+    "aliases": [],
+    "writers": [
+      "이온"
+    ],
+    "artists": [
+      "이온"
+    ],
+    "platform": "naver",
+    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=650304&no=1",
+    "status": "completed",
+    "ageRating": "all",
+    "genres": [
+      "로맨스",
+      "판타지",
+      "일상"
+    ],
+    "styles": [],
+    "moods": [
+      "밝은",
+      "설레는"
+    ],
+    "pace": "보통",
+    "summary": "평범한 대학생 은호와 어딘가 특별한 비밀을 지닌 소꿉친구 견우의 이야기.",
+    "popular": false,
+    "verified": false
+  }
+]
