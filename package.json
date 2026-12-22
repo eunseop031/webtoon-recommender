@@ -12,7 +12,8 @@
     "validate": "tsx scripts/validate-catalog.ts",
     "prebuild": "npm run validate",
     "classify": "tsx tools/classify/server.ts",
-    "check:release": "tsx scripts/check-release.ts"
+    "check:release": "tsx scripts/check-release.ts",
+    "e2e": "playwright test"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.24.0",
