@@ -11,7 +11,8 @@
     "typecheck": "tsc --noEmit",
     "validate": "tsx scripts/validate-catalog.ts",
     "prebuild": "npm run validate",
-    "classify": "tsx tools/classify/server.ts"
+    "classify": "tsx tools/classify/server.ts",
+    "check:release": "tsx scripts/check-release.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.24.0",
