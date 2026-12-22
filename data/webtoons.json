@@ -570,35 +570,6 @@
     "verified": false
   },
   {
-    "id": "middle-school-a",
-    "title": "여중생A",
-    "aliases": [],
-    "writers": [
-      "허5파6"
-    ],
-    "artists": [
-      "허5파6"
-    ],
-    "platform": "naver",
-    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=647946&no=1",
-    "status": "completed",
-    "ageRating": "12",
-    "genres": [
-      "드라마",
-      "학원"
-    ],
-    "styles": [],
-    "moods": [
-      "잔잔한",
-      "슬픈",
-      "감동적인"
-    ],
-    "pace": "느림",
-    "summary": "집과 학교 어디에도 마음 둘 곳이 없는 중학생이 게임과 글쓰기에 기대며 사람들에게 다가간다.",
-    "popular": true,
-    "verified": false
-  },
-  {
     "id": "revival-man",
     "title": "부활남",
     "aliases": [],
@@ -651,35 +622,6 @@
     ],
     "pace": "빠름",
     "summary": "큰 빚을 진 사람들이 거액의 상금을 나눠 갖는 폐쇄 공간 게임에 참가해 서로를 의심한다.",
-    "popular": true,
-    "verified": false
-  },
-  {
-    "id": "youth-blossom",
-    "title": "청춘 블라썸",
-    "aliases": [],
-    "writers": [
-      "홍덕"
-    ],
-    "artists": [
-      "NEMONE"
-    ],
-    "platform": "naver",
-    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=746834&no=1",
-    "status": "completed",
-    "ageRating": "12",
-    "genres": [
-      "로맨스",
-      "학원",
-      "드라마"
-    ],
-    "styles": [],
-    "moods": [
-      "설레는",
-      "슬픈"
-    ],
-    "pace": "보통",
-    "summary": "같은 학교를 거쳐 간 학생들의 풋풋한 사랑과 남은 상처를 여러 시점으로 엮는다.",
     "popular": true,
     "verified": false
   },
@@ -997,34 +939,6 @@
     "verified": false
   },
   {
-    "id": "peaceful-brothers",
-    "title": "오늘도 형제는 평화롭다",
-    "aliases": [],
-    "writers": [
-      "GIMS"
-    ],
-    "artists": [
-      "GIMS"
-    ],
-    "platform": "naver",
-    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=692510&no=1",
-    "status": "completed",
-    "ageRating": "12",
-    "genres": [
-      "개그",
-      "일상"
-    ],
-    "styles": [],
-    "moods": [
-      "웃긴",
-      "밝은"
-    ],
-    "pace": "빠름",
-    "summary": "사이가 좋은 듯 아닌 듯한 형제가 날마다 벌이는 유치하고 엉뚱한 사건들.",
-    "popular": false,
-    "verified": false
-  },
-  {
     "id": "mermaid-swim",
     "title": "인어를 위한 수영교실",
     "aliases": [],
@@ -1041,7 +955,8 @@
     "genres": [
       "로맨스",
       "학원",
-      "판타지"
+      "판타지",
+      "스포츠"
     ],
     "styles": [],
     "moods": [
@@ -1050,92 +965,6 @@
     ],
     "pace": "보통",
     "summary": "헤엄치지 못하는 인어 초아와 자신감 없는 수영 선수 수영이 서로를 도우며 자란다.",
-    "popular": false,
-    "verified": false
-  },
-  {
-    "id": "pull-hair",
-    "title": "머리카락을 뽑으면",
-    "aliases": [],
-    "writers": [
-      "이다몽"
-    ],
-    "artists": [
-      "이다몽"
-    ],
-    "platform": "naver",
-    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=729038&no=1",
-    "status": "completed",
-    "ageRating": "12",
-    "genres": [
-      "드라마",
-      "학원",
-      "로맨스"
-    ],
-    "styles": [],
-    "moods": [
-      "신비로운",
-      "긴장감 있는"
-    ],
-    "pace": "보통",
-    "summary": "머리카락이 뽑히면 기억을 잃는 중학생 지은이 사라진 방학의 기억을 되찾으려 한다.",
-    "popular": false,
-    "verified": false
-  },
-  {
-    "id": "garden-club",
-    "title": "텃밭부 사건일지",
-    "aliases": [],
-    "writers": [
-      "오이츄"
-    ],
-    "artists": [
-      "오이츄"
-    ],
-    "platform": "naver",
-    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=732259&no=1",
-    "status": "completed",
-    "ageRating": "15",
-    "genres": [
-      "스릴러",
-      "학원",
-      "드라마"
-    ],
-    "styles": [],
-    "moods": [
-      "긴장감 있는",
-      "어두운"
-    ],
-    "pace": "보통",
-    "summary": "여자중학교로 전학 온 예온이 텃밭부 친구들과 함께 학교에서 일어난 사건의 진실을 쫓는다.",
-    "popular": false,
-    "verified": false
-  },
-  {
-    "id": "blooming-day",
-    "title": "꽃 피는 날",
-    "aliases": [],
-    "writers": [
-      "두루"
-    ],
-    "artists": [
-      "두루"
-    ],
-    "platform": "naver",
-    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=703841&no=1",
-    "status": "completed",
-    "ageRating": "all",
-    "genres": [
-      "로맨스",
-      "학원"
-    ],
-    "styles": [],
-    "moods": [
-      "설레는",
-      "잔잔한"
-    ],
-    "pace": "느림",
-    "summary": "버스에서 우연히 만난 다른 학교 두 학생이 천천히 서로의 마음을 알아 간다.",
     "popular": false,
     "verified": false
   },
@@ -1165,35 +994,6 @@
     ],
     "pace": "빠름",
     "summary": "바이러스로 무너진 다른 차원의 세계에서 살아남은 인간과 그들을 지키는 존재가 싸움을 이어 간다.",
-    "popular": false,
-    "verified": false
-  },
-  {
-    "id": "girl-i-know",
-    "title": "아는 여자애",
-    "aliases": [],
-    "writers": [
-      "허니비"
-    ],
-    "artists": [
-      "허니비"
-    ],
-    "platform": "naver",
-    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=738809&no=1",
-    "status": "completed",
-    "ageRating": "12",
-    "genres": [
-      "로맨스",
-      "학원",
-      "판타지"
-    ],
-    "styles": [],
-    "moods": [
-      "설레는",
-      "슬픈"
-    ],
-    "pace": "보통",
-    "summary": "2009년으로 돌아간 하영이 죽은 첫사랑의 운명과 자신의 과거를 바꾸려 한다.",
     "popular": false,
     "verified": false
   },
@@ -1685,31 +1485,232 @@
     "verified": false
   },
   {
-    "id": "super-secret",
-    "title": "슈퍼 시크릿",
+    "id": "duke-mansion",
+    "title": "그녀가 공작저로 가야 했던 사정",
     "aliases": [],
     "writers": [
-      "이온"
+      "밀차"
     ],
     "artists": [
-      "이온"
+      "고래"
     ],
-    "platform": "naver",
-    "episode1Url": "https://comic.naver.com/webtoon/detail?titleId=650304&no=1",
+    "platform": "kakao-webtoon",
+    "episode1Url": "https://webtoon.kakao.com/viewer/%EA%B7%B8%EB%85%80%EA%B0%80-%EA%B3%B5%EC%9E%91%EC%A0%80%EB%A1%9C-%EA%B0%80%EC%95%BC-%ED%96%88%EB%8D%98-%EC%82%AC%EC%A0%95-001/123103",
     "status": "completed",
-    "ageRating": "all",
+    "ageRating": "12",
     "genres": [
-      "로맨스",
-      "판타지",
-      "일상"
+      "로맨스판타지",
+      "로맨스"
     ],
     "styles": [],
     "moods": [
-      "밝은",
+      "설레는",
+      "밝은"
+    ],
+    "pace": "보통",
+    "summary": "소설 속 곧 죽을 조연이 된 재수생이 살아남으려고 남자 주인공인 공작에게 계약 약혼을 제안한다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "mudang-hero",
+    "title": "무당기협",
+    "aliases": [],
+    "writers": [
+      "은열"
+    ],
+    "artists": [
+      "화람"
+    ],
+    "platform": "kakao-webtoon",
+    "episode1Url": "https://webtoon.kakao.com/viewer/%EB%AC%B4%EB%8B%B9%EA%B8%B0%ED%98%91-002/133389",
+    "status": "ongoing",
+    "ageRating": "15",
+    "genres": [
+      "무협",
+      "액션"
+    ],
+    "styles": [],
+    "moods": [
+      "통쾌한",
+      "웃긴"
+    ],
+    "pace": "빠름",
+    "summary": "사파의 우두머리가 무당파의 어린 도동 몸에서 깨어나 도사로 두 번째 삶을 산다.",
+    "popular": true,
+    "verified": false
+  },
+  {
+    "id": "login-murim",
+    "title": "로그인 무림",
+    "aliases": [],
+    "writers": [
+      "제로빅"
+    ],
+    "artists": [
+      "장철벽"
+    ],
+    "platform": "kakao-webtoon",
+    "episode1Url": "https://webtoon.kakao.com/viewer/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%AC%B4%EB%A6%BC-001/130387",
+    "status": "ongoing",
+    "ageRating": "15",
+    "genres": [
+      "무협",
+      "액션",
+      "판타지"
+    ],
+    "styles": [],
+    "moods": [
+      "통쾌한"
+    ],
+    "pace": "빠름",
+    "summary": "벌이가 시원찮은 최하위 헌터가 낡은 게임기로 무림에 접속해 무공을 익힌다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "princess-imprint",
+    "title": "황녀, 반역자를 각인시키다",
+    "aliases": [],
+    "writers": [
+      "이린비"
+    ],
+    "artists": [
+      "수리",
+      "여운",
+      "녹차씨"
+    ],
+    "platform": "kakao-webtoon",
+    "episode1Url": "https://webtoon.kakao.com/viewer/%ED%99%A9%EB%85%80-%EB%B0%98%EC%97%AD%EC%9E%90%EB%A5%BC-%EA%B0%81%EC%9D%B8%EC%8B%9C%ED%82%A4%EB%8B%A4-001/140971",
+    "status": "completed",
+    "ageRating": "15",
+    "genres": [
+      "로맨스판타지",
+      "로맨스"
+    ],
+    "styles": [],
+    "moods": [
+      "긴장감 있는",
       "설레는"
     ],
     "pace": "보통",
-    "summary": "평범한 대학생 은호와 어딘가 특별한 비밀을 지닌 소꿉친구 견우의 이야기.",
+    "summary": "죽음 뒤 8년 전으로 돌아온 황녀가 황실의 몰락을 막으려고 반란의 주역을 자기 기사로 삼는다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "perfect-game",
+    "title": "퍼펙트 게임",
+    "aliases": [],
+    "writers": [
+      "장이"
+    ],
+    "artists": [
+      "장이"
+    ],
+    "platform": "kakao-webtoon",
+    "episode1Url": "https://webtoon.kakao.com/viewer/%ED%8D%BC%ED%8E%99%ED%8A%B8-%EA%B2%8C%EC%9E%84-002/2231",
+    "status": "completed",
+    "ageRating": "all",
+    "genres": [
+      "스포츠",
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "따뜻한",
+      "감동적인"
+    ],
+    "pace": "보통",
+    "summary": "일에 치여 사는 직장인들이 주말마다 야구장에 모여 서툴지만 진지하게 경기를 치른다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "pro-baseball",
+    "title": "프로야구생존기",
+    "aliases": [],
+    "writers": [
+      "최훈"
+    ],
+    "artists": [
+      "최훈"
+    ],
+    "platform": "kakao-webtoon",
+    "episode1Url": "https://webtoon.kakao.com/viewer/%ED%94%84%EB%A1%9C%EC%95%BC%EA%B5%AC%EC%83%9D%EC%A1%B4%EA%B8%B0-001/197383",
+    "status": "ongoing",
+    "ageRating": "12",
+    "genres": [
+      "스포츠",
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "긴장감 있는",
+      "웃긴"
+    ],
+    "pace": "보통",
+    "summary": "입단 시험으로 신생 구단에 들어간 노영웅이 치열한 프로 무대에서 자리를 지키려 애쓴다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "muscle-joseon",
+    "title": "근육조선",
+    "aliases": [],
+    "writers": [
+      "차돌박E"
+    ],
+    "artists": [
+      "비컵남자",
+      "레이카",
+      "넛"
+    ],
+    "platform": "kakao-webtoon",
+    "episode1Url": "https://webtoon.kakao.com/viewer/%EA%B7%BC%EC%9C%A1%EC%A1%B0%EC%84%A0-001/235107",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "역사",
+      "판타지",
+      "개그"
+    ],
+    "styles": [],
+    "moods": [
+      "웃긴",
+      "통쾌한"
+    ],
+    "pace": "빠름",
+    "summary": "헬스 트레이너가 수양대군의 몸으로 깨어나 조선에 운동 바람을 일으킨다.",
+    "popular": false,
+    "verified": false
+  },
+  {
+    "id": "space-sweepers",
+    "title": "승리호",
+    "aliases": [],
+    "writers": [
+      "홍작가"
+    ],
+    "artists": [
+      "홍작가"
+    ],
+    "platform": "kakao-webtoon",
+    "episode1Url": "https://webtoon.kakao.com/viewer/%EC%8A%B9%EB%A6%AC%ED%98%B8-001/87256",
+    "status": "completed",
+    "ageRating": "12",
+    "genres": [
+      "SF",
+      "액션",
+      "드라마"
+    ],
+    "styles": [],
+    "moods": [
+      "긴장감 있는",
+      "따뜻한"
+    ],
+    "pace": "빠름",
+    "summary": "사연 많은 네 선원이 우주 쓰레기를 치우는 배를 타고 돈을 좇다 큰 사건에 휘말린다.",
     "popular": false,
     "verified": false
   }
