@@ -1,7 +1,6 @@
+import { App } from "@/components/App";
+import { getPublicCatalog } from "@/lib/catalog";
+
 export default function Home() {
-  return (
-    <main>
-      <div>Hello world!</div>
-    </main>
-  );
+  return <App catalog={getPublicCatalog()} />;
 }
