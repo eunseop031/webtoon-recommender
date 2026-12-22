@@ -52,10 +52,11 @@ test("추가한 작품을 제거한다", () => {
   expect(removeLiked(t, "moon").liked).toEqual([]);
   expect(removeLiked(t, "모름").unknownTitles).toEqual([]);
 });
-test("재미없던 작품은 본 작품으로 옮기고, 모르는 작품이면 그대로다", () => {
+test("재미없던 작품은 본 작품으로 옮기고, 모르는 작품은 제목으로 기억한다", () => {
   const t = taste({ liked: ["moon"] });
   expect(addNotFun(t, "달빛 아래", catalog)).toMatchObject({ liked: [], seen: ["moon"] });
-  expect(addNotFun(t, "모르는 작품", catalog)).toEqual(t);
+  const u = addNotFun(addNotFun(taste({ unknownTitles: ["모르는 작품"] }), "모르는 작품", catalog), "모르는작품", catalog);
+  expect(u).toMatchObject({ unknownTitles: [], skippedTitles: ["모르는 작품"] });
 });
 test("같은 작품의 피드백은 마지막 것만 남는다", () => {
   let t = setFeedback(taste(), { id: "moon", kind: "like" });
@@ -68,6 +69,10 @@ test("이미 봤어요는 피드백을 대신하고, 피드백은 이미 봤어�
   expect(t).toMatchObject({ seen: ["moon"], feedback: [] });
   t = setFeedback(t, { id: "moon", kind: "like" });
   expect(t.seen).toEqual([]);
+});
+test("새 추천이 없으면 지난 추천을 남긴다", () => {
+  const t = taste({ last: [{ id: "a", reason: "이유" }], recommended: ["a"] });
+  expect(applyResult(t, [])).toEqual(t);
 });
 test("새 추천은 last를 바꾸고 이력에 중복 없이 쌓인다", () => {
   const p = (id: string) => ({ id, reason: "이유" });

@@ -22,7 +22,7 @@ beforeEach(() => {
   vi.mocked(shrinkToJpeg).mockReset().mockResolvedValue(new Blob(["jpeg"]));
   onTitles = vi.fn<(t: string[]) => void>();
   onFail = vi.fn<() => void>();
-  render(<CaptureUpload onTitles={onTitles} onFail={onFail} />);
+  render(<CaptureUpload onTitles={onTitles} onFail={onFail} onBusy={() => {}} />);
 });
 afterEach(() => {
   cleanup();

@@ -29,6 +29,7 @@
 <body>
 <div id="progress" role="status"></div>
 <div id="counts" class="counts"></div>
+<label>작품 바로 열기 <select id="jump"></select></label>
 <main id="main"></main>
 <p id="error" role="alert"></p>
 <script type="module">
@@ -41,8 +42,9 @@ const el = (tag, props = {}, ...kids) => {
 const data = await (await fetch("/data")).json();
 const skipped = new Set();
 let draft;
+let openId = "";
 
-const next = () => data.webtoons.find((w) => !w.verified && !skipped.has(w.id));
+const next = () => data.webtoons.find((w) => w.id === openId) ?? data.webtoons.find((w) => !w.verified && !skipped.has(w.id));
 
 function toggles(items, field, max, draw) {
   return items.map((item) => {
@@ -83,13 +85,16 @@ function render() {
   }));
   $("error").textContent = "";
   const w = next();
+  $("jump").replaceChildren(el("option", { value: "", textContent: "다음 미확인 작품" }),
+    ...data.webtoons.map((x) => el("option", { value: x.id, textContent: (x.verified ? "✓ " : "") + x.title })));
+  $("jump").value = openId;
   if (!w) {
     $("main").replaceChildren(el("h1", {}, "분류할 작품이 없습니다"),
       el("p", {}, skipped.size ? `건너뛴 작품 ${skipped.size}편은 새로고침하면 다시 나옵니다.` : "모두 확인했습니다."));
     return;
   }
   draft = structuredClone(w);
-  const skip = (text) => el("button", { type: "button", onclick: () => { skipped.add(w.id); render(); } }, text);
+  const skip = (text) => el("button", { type: "button", onclick: () => { skipped.add(w.id); openId = ""; render(); } }, text);
   $("main").replaceChildren(
     el("h1", {}, w.title),
     el("p", {}, `글 ${w.writers.join(", ")} · 그림 ${w.artists.join(", ")}`),
@@ -117,8 +122,10 @@ async function save(id) {
   const body = await res?.json();
   if (!res?.ok) { $("error").textContent = body?.error ?? "저장하지 못했어요. 도구가 켜져 있는지 확인해 주세요."; return; }
   data.webtoons = data.webtoons.map((w) => (w.id === id ? body : w));
+  openId = "";
   render();
 }
+$("jump").onchange = () => { openId = $("jump").value; render(); };
 render();
 </script>
 </body>

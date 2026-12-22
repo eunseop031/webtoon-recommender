@@ -149,17 +149,53 @@ test("목록에서 사라진 작품만 빠진다", () => {
   saveTaste(saved({ last: ["gone", "a", "b"].map((id) => ({ id, reason: "이유" })) }));
   render(<App catalog={catalog} />);
   expect(screen.getAllByRole("article")).toHaveLength(2);
-  expect(screen.queryByText(/얼마 남지 않았어요/)).toBeNull();
+  expect(screen.queryByText(/거의 다 추천했어요/)).toBeNull();
 });
-test.each([[["d"]], [[]]])("남은 작품이 적으면 받은 만큼 보여주고 취향 수정을 안내한다 %j", async (ids) => {
+test.each([[["d"], 1], [[], 3]])("남은 작품이 적으면 받은 만큼(없으면 지난 추천을) 보여주고 다시 보기를 권한다 %j", async (ids, shown) => {
   const user = userEvent.setup();
   saveTaste(saved());
   fetchMock.mockResolvedValue(ok(ids));
   render(<App catalog={catalog} />);
   await user.click(button("다른 추천 받기"));
-  expect(await screen.findByText(/조건에 맞는 새 작품이 얼마 남지 않았어요/)).toBeInTheDocument();
-  expect(screen.queryAllByRole("article")).toHaveLength(ids.length);
-  expect(button("취향 수정")).toBeInTheDocument();
+  expect(await screen.findByText(/등록된 작품을 거의 다 추천했어요/)).toBeInTheDocument();
+  expect(screen.queryAllByRole("article")).toHaveLength(shown);
+  expect(button("추천했던 작품 다시 보기")).toBeInTheDocument();
+});
+test("추천했던 작품 다시 보기는 이력만 비우고 피드백과 본 작품은 계속 뺀다", async () => {
+  const user = userEvent.setup();
+  const everything = catalog.map((w) => w.id);
+  saveTaste(saved({ recommended: everything, feedback: [{ id: "a", kind: "dislike" }], seen: ["b"] }));
+  fetchMock.mockRejectedValue(new TypeError("network"));
+  render(<App catalog={catalog} />);
+  await user.click(button("다른 추천 받기"));
+  await user.click(await screen.findByRole("button", { name: "추천했던 작품 다시 보기" }));
+  await vi.waitFor(() => expect(loadTaste().recommended).toHaveLength(3));
+  expect(loadTaste()).toMatchObject({ feedback: [{ id: "a", kind: "dislike" }], seen: ["b"] });
+  expect(loadTaste().recommended).not.toContain("a");
+  expect(loadTaste().recommended).not.toContain("b");
+});
+test("검색창에서 Enter를 누르면 입력한 제목이 추가된다", async () => {
+  const user = userEvent.setup();
+  render(<App catalog={catalog} />);
+  await toLiked(user);
+  const box = screen.getByRole("searchbox");
+  await user.type(box, "달빛아래{Enter}");
+  await user.type(box, "없는 작품{Enter}");
+  await user.type(box, "{Enter}");
+  expect(loadTaste()).toMatchObject({ liked: ["moon"], unknownTitles: ["없는 작품"] });
+});
+test("캡처를 읽는 동안에는 다음으로 넘어갈 수 없다", async () => {
+  const user = userEvent.setup();
+  vi.spyOn(await import("@/lib/capture/shrink"), "shrinkToJpeg").mockResolvedValue(new Blob(["x"]));
+  let finish = (_: Response) => {};
+  fetchMock.mockReturnValue(new Promise<Response>((r) => (finish = r)));
+  render(<App catalog={catalog} />);
+  await toLiked(user);
+  await user.upload(screen.getByLabelText("캡처 올리기"), new File(["x"], "a.png", { type: "image/png" }));
+  expect(button("건너뛰기")).toBeDisabled();
+  expect(button("이전")).toBeDisabled();
+  finish(Response.json({ titles: [] }));
+  await vi.waitFor(() => expect(button("건너뛰기")).toBeEnabled());
 });
 test("처음부터 다시는 한 번 더 확인하고 모두 지운다", async () => {
   const user = userEvent.setup();

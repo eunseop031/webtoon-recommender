@@ -3,7 +3,7 @@ import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import { z } from "zod";
 import { getAI } from "@/lib/ai-client";
 import { STYLES, type PublicWebtoon } from "@/lib/catalog/schema";
-import { RECOMMEND_COUNT } from "@/lib/config";
+import { MAX_AI_HISTORY, RECOMMEND_COUNT } from "@/lib/config";
 import type { Recommendation, RecommendRequest } from "@/lib/taste/schema";
 
 const outputSchema = z.object({ picks: z.array(z.object({ id: z.string(), reason: z.string() })) });
@@ -50,8 +50,8 @@ export async function pickWithAI(
 
   const data = {
     taste: { art_styles: labels(req.styles), genres: req.genres },
-    liked: req.liked.flatMap((id) => find(id) ?? []).map(describe),
-    feedback: req.feedback.flatMap((f) => {
+    liked: req.liked.slice(-MAX_AI_HISTORY).flatMap((id) => find(id) ?? []).map(describe),
+    feedback: req.feedback.slice(-MAX_AI_HISTORY).flatMap((f) => {
       const w = find(f.id);
       return w ? [{ kind: f.kind, reason: f.reason, webtoon: describe(w) }] : [];
     }),

@@ -75,3 +75,13 @@ test("점수 추천은 3편이고, 겹치는 취향이 없어도 작품 정보�
   expect(picks[0].reason).toContain("무협");
   expect(picks[0].reason).toContain("통쾌한");
 });
+test("제목으로만 적힌 작품도, 잘린 제목이면 해당할 수 있는 작품 모두 제외한다", () => {
+  const c = [
+    makePublic({ id: "k1", title: "검은 숲의 기사단 1부" }),
+    makePublic({ id: "k2", title: "검은 숲의 기사단 2부" }),
+    makePublic({ id: "new", title: "나중에 추가된 작품" }),
+    makePublic({ id: "x", title: "다른 작품" }),
+  ];
+  expect(ids(makeRequest({ unknownTitles: ["검은 숲의 기사…", "나중에 추가된 작품"] }), c)).toEqual(["x"]);
+  expect(ids(makeRequest({ skippedTitles: ["검은 숲의 기사…"] }), c)).toEqual(["new", "x"]);
+});

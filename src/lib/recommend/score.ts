@@ -1,4 +1,5 @@
 // 브라우저와 서버가 함께 쓴다. 서버 전용 모듈을 가져오지 않는다.
+import { findByTitle } from "@/lib/catalog/match";
 import type { PublicWebtoon } from "@/lib/catalog/schema";
 import { CANDIDATE_COUNT, RECOMMEND_COUNT } from "@/lib/config";
 import type { Feedback, Recommendation, RecommendRequest } from "@/lib/taste/schema";
@@ -50,6 +51,7 @@ function average(tags: string[], weights: Weights): number {
 export function rankCandidates(req: RecommendRequest, catalog: PublicWebtoon[]): PublicWebtoon[] {
   const excluded = new Set([
     ...req.liked, ...req.seen, ...req.recommended, ...req.feedback.map((f) => f.id),
+    ...[...req.unknownTitles, ...req.skippedTitles].flatMap((t) => findByTitle(t, catalog)),
   ]);
   const weights = buildWeights(req, catalog);
   return catalog

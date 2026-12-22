@@ -1,5 +1,5 @@
 "use client";
-import { useRef, useState } from "react";
+import { useRef, useState, type FormEvent } from "react";
 import { matchTitle, searchTitles } from "@/lib/catalog/match";
 import type { PublicWebtoon } from "@/lib/catalog/schema";
 import { addLiked, addNotFun, removeLiked } from "@/lib/taste/store";
@@ -12,6 +12,7 @@ import css from "./ui.module.css";
 export function LikedStep({ taste, catalog, onChange, onNext, onBack }: StepProps & { catalog: PublicWebtoon[] }) {
   const [query, setQuery] = useState("");
   const [review, setReview] = useState<string[]>([]);
+  const [reading, setReading] = useState(false);
   const searchRef = useRef<HTMLInputElement>(null);
 
   const results = searchTitles(query, catalog);
@@ -34,6 +35,10 @@ export function LikedStep({ taste, catalog, onChange, onNext, onBack }: StepProp
     setQuery("");
     searchRef.current?.focus();
   };
+  const submit = (e: FormEvent) => {
+    e.preventDefault();
+    if (typed) add(typed);
+  };
   const finishReview = (liked: string[], notFun: string[]) => {
     let next = taste;
     for (const t of liked) next = addLiked(next, t, catalog);
@@ -47,13 +52,15 @@ export function LikedStep({ taste, catalog, onChange, onNext, onBack }: StepProp
       <StepHeading>재미있게 본 웹툰이 있나요?</StepHeading>
       <p className={css.lead}>알려주시면 분위기가 비슷한 작품을 찾아요. 건너뛰어도 괜찮아요.</p>
 
-      <label className={css.field}>
-        제목으로 찾기
-        <input
-          ref={searchRef} type="search" value={query} maxLength={60} autoComplete="off"
-          onChange={(e) => setQuery(e.target.value)}
-        />
-      </label>
+      <form onSubmit={submit}>
+        <label className={css.field}>
+          제목으로 찾기
+          <input
+            ref={searchRef} type="search" enterKeyHint="done" value={query} maxLength={60} autoComplete="off"
+            onChange={(e) => setQuery(e.target.value)}
+          />
+        </label>
+      </form>
       {typed && (
         <ul className={css.results}>
           {results.map((w) => (
@@ -84,12 +91,13 @@ export function LikedStep({ taste, catalog, onChange, onNext, onBack }: StepProp
       <CaptureUpload
         onTitles={(titles) => setReview((prev) => [...new Set([...prev, ...titles])])}
         onFail={() => searchRef.current?.focus()}
+        onBusy={setReading}
       />
       {review.length > 0 && <CaptureReview titles={review} catalog={catalog} onDone={finishReview} />}
 
       <div className={css.bar}>
-        <button type="button" onClick={onBack}>이전</button>
-        <button type="button" className={css.primary} disabled={review.length > 0} onClick={onNext}>
+        <button type="button" disabled={reading} onClick={onBack}>이전</button>
+        <button type="button" className={css.primary} disabled={reading || review.length > 0} onClick={onNext}>
           {selected.length ? "추천 받기" : "건너뛰기"}
         </button>
       </div>

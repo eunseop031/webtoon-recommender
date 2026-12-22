@@ -8,17 +8,23 @@ export function normalizeTitle(s: string): string {
 
 const namesOf = (w: Titled) => [w.title, ...w.aliases].map(normalizeTitle);
 
-export function matchTitle(raw: string, catalog: Titled[]): string | null {
+// 적힌 제목에 해당할 수 있는 작품 모두
+export function findByTitle(raw: string, catalog: Titled[]): string[] {
   const key = normalizeTitle(raw);
-  if (!key) return null;
-  const only = (found: Titled[]) => (found.length === 1 ? found[0].id : null);
+  if (!key) return [];
+  const ids = (hit: (name: string) => boolean) => catalog.filter((w) => namesOf(w).some(hit)).map((w) => w.id);
 
   // 목록 화면에서 "긴 제목…"처럼 잘린 경우
   if (/(…|\.{2,})\s*$/.test(raw)) {
-    if (key.length < MIN_TRUNCATED_LENGTH) return null;
-    return only(catalog.filter((w) => namesOf(w).some((n) => n.startsWith(key))));
+    return key.length < MIN_TRUNCATED_LENGTH ? [] : ids((n) => n.startsWith(key));
   }
-  return only(catalog.filter((w) => namesOf(w).includes(key)));
+  return ids((n) => n === key);
+}
+
+// 하나로 특정될 때만 연결한다.
+export function matchTitle(raw: string, catalog: Titled[]): string | null {
+  const found = findByTitle(raw, catalog);
+  return found.length === 1 ? found[0] : null;
 }
 
 export function searchTitles<T extends Titled>(q: string, catalog: T[], limit = 8): T[] {

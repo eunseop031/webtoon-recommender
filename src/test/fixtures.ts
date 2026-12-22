@@ -34,6 +34,7 @@ export function makeRequest(over: Partial<RecommendRequest> = {}): RecommendRequ
     genres: ["로맨스"],
     liked: [],
     unknownTitles: [],
+    skippedTitles: [],
     seen: [],
     feedback: [],
     recommended: [],

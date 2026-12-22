@@ -19,9 +19,9 @@ async function readCapture(file: File): Promise<string[]> {
   return responseSchema.parse(await res.json()).titles;
 }
 
-type Props = { onTitles(titles: string[]): void; onFail(): void };
+type Props = { onTitles(titles: string[]): void; onFail(): void; onBusy(busy: boolean): void };
 
-export function CaptureUpload({ onTitles, onFail }: Props) {
+export function CaptureUpload({ onTitles, onFail, onBusy }: Props) {
   const [progress, setProgress] = useState("");
   const [errors, setErrors] = useState<string[]>([]);
 
@@ -34,6 +34,7 @@ export function CaptureUpload({ onTitles, onFail }: Props) {
       return;
     }
     setErrors([]);
+    onBusy(true);
     const titles = new Set<string>();
     const problems: string[] = [];
     let tooLong = false;
@@ -47,6 +48,7 @@ export function CaptureUpload({ onTitles, onFail }: Props) {
       }
     }
     setProgress("");
+    onBusy(false);
     const long = tooLong ? ["너무 긴 캡처예요. 화면 한 장씩 캡처해 주세요"] : [];
     if (titles.size > 0) {
       setErrors([...long, ...problems]);

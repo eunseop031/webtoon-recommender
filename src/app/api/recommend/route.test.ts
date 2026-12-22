@@ -20,6 +20,11 @@ test("잘못된 요청은 400", async () => {
   expect(res.status).toBe(400);
   expect(await res.json()).toEqual({ error: "invalid_request" });
 });
+test("같은 작품을 반복해 부풀린 요청은 400", async () => {
+  expect((await post(JSON.stringify(makeRequest({ liked: ["a", "a"] })))).status).toBe(400);
+  const f = { id: "a", kind: "like" as const };
+  expect((await post(JSON.stringify(makeRequest({ feedback: [f, f] })))).status).toBe(400);
+});
 test("AI 설정이 없어도 점수 추천 3편을 준다", async () => {
   const res = await post(JSON.stringify(makeRequest()));
   expect(res.status).toBe(200);

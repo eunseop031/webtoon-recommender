@@ -1,6 +1,6 @@
 import { matchTitle, normalizeTitle } from "@/lib/catalog/match";
 import type { PublicWebtoon } from "@/lib/catalog/schema";
-import { MAX_UNKNOWN_TITLES } from "@/lib/config";
+import { MAX_SKIPPED_TITLES, MAX_UNKNOWN_TITLES } from "@/lib/config";
 import {
   EMPTY_TASTE, MAX_TITLE_LENGTH, tasteSchema, type Feedback, type Recommendation, type Taste,
 } from "./schema";
@@ -36,13 +36,18 @@ export function clearTaste(): void {
 const without = (items: string[], item: string) => items.filter((i) => i !== item);
 const withItem = (items: string[], item: string) => (items.includes(item) ? items : [...items, item]);
 
+const sameTitle = (a: string, b: string) => normalizeTitle(a) === normalizeTitle(b);
+
+function withTitle(titles: string[], title: string, max: number): string[] {
+  const name = title.trim().slice(0, MAX_TITLE_LENGTH);
+  if (!normalizeTitle(name) || titles.some((t) => sameTitle(t, name))) return titles;
+  return [...titles, name].slice(-max);
+}
+
 export function addLiked(t: Taste, title: string, catalog: PublicWebtoon[]): Taste {
   const id = matchTitle(title, catalog);
   if (id) return { ...t, liked: withItem(t.liked, id).slice(-100) };
-  const name = title.trim().slice(0, MAX_TITLE_LENGTH);
-  const key = normalizeTitle(name);
-  if (!key || t.unknownTitles.some((u) => normalizeTitle(u) === key)) return t;
-  return { ...t, unknownTitles: [...t.unknownTitles, name].slice(-MAX_UNKNOWN_TITLES) };
+  return { ...t, unknownTitles: withTitle(t.unknownTitles, title, MAX_UNKNOWN_TITLES) };
 }
 
 export function removeLiked(t: Taste, idOrTitle: string): Taste {
@@ -51,7 +56,12 @@ export function removeLiked(t: Taste, idOrTitle: string): Taste {
 
 export function addNotFun(t: Taste, title: string, catalog: PublicWebtoon[]): Taste {
   const id = matchTitle(title, catalog);
-  return id ? { ...t, liked: without(t.liked, id), seen: withItem(t.seen, id) } : t;
+  if (id) return { ...t, liked: without(t.liked, id), seen: withItem(t.seen, id) };
+  return {
+    ...t,
+    unknownTitles: t.unknownTitles.filter((u) => !sameTitle(u, title)),
+    skippedTitles: withTitle(t.skippedTitles, title, MAX_SKIPPED_TITLES),
+  };
 }
 
 export function setFeedback(t: Taste, f: Feedback): Taste {
@@ -63,5 +73,6 @@ export function markSeen(t: Taste, id: string): Taste {
 }
 
 export function applyResult(t: Taste, picks: Recommendation[]): Taste {
+  if (picks.length === 0) return t;
   return { ...t, last: picks, recommended: picks.reduce((acc, p) => withItem(acc, p.id), t.recommended) };
 }

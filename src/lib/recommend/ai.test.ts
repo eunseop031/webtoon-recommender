@@ -49,6 +49,20 @@ test("후보가 3편보다 적으면 그만큼만 요구한다", async () => {
   expect(await pickWithAI(makeRequest(), candidates.slice(0, 2), catalog)).toHaveLength(2);
   expect(parse.mock.calls[0][0].system).toContain("정확히 2편");
 });
+test("피드백과 본 작품은 최근 30개까지만 보내고, 재미없던 제목은 보내지 않는다", async () => {
+  const parse = fakeAI({ stop_reason: "end_turn", parsed_output: { picks } });
+  const many = Array.from({ length: 50 }, (_, i) => makePublic({ id: `m${i}` }));
+  const req = makeRequest({
+    liked: many.map((w) => w.id), feedback: many.map((w) => ({ id: w.id, kind: "like" as const })), skippedTitles: ["재미없던 제목"],
+  });
+  await pickWithAI(req, candidates, [...catalog, ...many]);
+  const content = parse.mock.calls[0][0].messages[0].content;
+  const sent = JSON.parse(content);
+  expect(sent.liked).toHaveLength(30);
+  expect(sent.liked[29].id).toBe("m49");
+  expect(sent.feedback).toHaveLength(30);
+  expect(content).not.toContain("재미없던 제목");
+});
 test("정상 종료가 아니면 실패로 본다", async () => {
   fakeAI({ stop_reason: "max_tokens", parsed_output: { picks } });
   await expect(pickWithAI(makeRequest(), candidates, catalog)).rejects.toThrow("max_tokens");
